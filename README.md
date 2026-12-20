@@ -4,7 +4,7 @@
 
 <img src="banner.png" width="100%" alt="Shyam Hari — AI and Data Science">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/intro-dark.svg"><img src="profile/cards/intro-light.svg" width="100%" alt="Aspiring data scientist. I’m a final-year B.Tech student at SJCET Palai studying AI and Data Science. I use Python and SQL to explore data, and I’m learning R."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/intro-dark.svg"><img src="profile/cards/intro-light.svg" width="100%" alt="AI/ML/DATA SCIENCE. I’m a final-year B.Tech student at SJCET Palai studying AI and Data Science. I use Python and SQL to explore data, and I’m learning R."></picture>
 
 <a href="https://www.linkedin.com/in/shyam-hari-5389492b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkedin-dark.svg"><img src="profile/cards/linkedin-light.svg" width="32%" alt="LinkedIn"></picture></a> <a href="mailto:shyamhwrk@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/email-dark.svg"><img src="profile/cards/email-light.svg" width="32%" alt="Email Shyam"></picture></a> <a href="https://github.com/shyamhari1074"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-dark.svg"><img src="profile/cards/github-light.svg" width="32%" alt="GitHub"></picture></a>
 
