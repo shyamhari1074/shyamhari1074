@@ -1,0 +1,18 @@
+{
+  "username": "shyamhari1074",
+  "linkedin": "https://www.linkedin.com/in/shyam-hari-5389492b3/",
+  "email": "shyamhwrk@gmail.com",
+  "headline": "Aspiring data scientist",
+  "intro": [
+    "I’m a final-year B.Tech student at SJCET Palai",
+    "studying AI and Data Science. I use Python and",
+    "SQL to explore data, and I’m learning R."
+  ],
+  "toolkit": [
+    ["Languages", "Python · SQL · Java · C · C++"],
+    ["Analysis", "pandas · NumPy · SciPy · Jupyter"],
+    ["ML", "PyTorch · TensorFlow · scikit-learn"],
+    ["Visuals", "Matplotlib · Seaborn · Plotly · Power BI · Tableau"],
+    ["Tools", "MySQL · MongoDB · Git · GitHub · PyCharm"]
+  ]
+}
