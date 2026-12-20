@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Languages: Python · SQL · Java · C · C++. Analysis: pandas · NumPy · SciPy · Jupyter. ML: PyTorch · TensorFlow · scikit-learn. Visuals: Matplotlib · Seaborn · Plotly · Power BI · Tableau. Tools: MySQL · MongoDB · Git · GitHub · PyCharm"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="27 public repos, 32 followers, 3 stars on non-forks. Joined 2024."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Primary language of public non-forks with a detected language. Python: 10, Jupyter Notebook: 7, HTML: 3, C: 1, Java: 1"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="27 public repos, 32 followers, 3 stars on non-forks. Joined 2024."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Primary language of public non-forks with a detected language. Python: 11, Jupyter Notebook: 7, HTML: 3, C: 1, Java: 1"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="2025-12-21 to 2026-12-20. 25 active days. Peak: 12 contributions in a day. Longest streak in this period: 3 days."></picture>
 
