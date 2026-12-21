@@ -4,7 +4,7 @@
 
 <img src="banner.png" width="100%" alt="Shyam Hari — AI and Data Science">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/intro-dark.svg"><img src="profile/cards/intro-light.svg" width="100%" alt="AI/ML/DATA SCIENCE. I’m a final-year B.Tech student at SJCET Palai studying AI and Data Science. I use Python and SQL to explore data, and I’m learning R."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/intro-dark.svg"><img src="profile/cards/intro-light.svg" width="100%" alt="Aspiring data scientist. I’m a final-year B.Tech student at SJCET Palai studying AI and Data Science. I use Python and SQL to explore data, and I’m learning R."></picture>
 
 <a href="https://www.linkedin.com/in/shyam-hari-5389492b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkedin-dark.svg"><img src="profile/cards/linkedin-light.svg" width="32%" alt="LinkedIn"></picture></a> <a href="mailto:shyamhwrk@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/email-dark.svg"><img src="profile/cards/email-light.svg" width="32%" alt="Email Shyam"></picture></a> <a href="https://github.com/shyamhari1074"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-dark.svg"><img src="profile/cards/github-light.svg" width="32%" alt="GitHub"></picture></a>
 
@@ -12,7 +12,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="27 public repos, 32 followers, 3 stars on non-forks. Joined 2024."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Primary language of public non-forks with a detected language. Python: 11, Jupyter Notebook: 7, HTML: 3, C: 1, Java: 1"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="2025-12-21 to 2026-12-20. 25 active days. Peak: 12 contributions in a day. Longest streak in this period: 3 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="2025-12-22 to 2026-12-21. 26 active days. Peak: 12 contributions in a day. Longest streak in this period: 3 days."></picture>
 
 </div>
 
