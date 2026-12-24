@@ -12,7 +12,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="27 public repos, 32 followers, 3 stars on non-forks. Joined 2024."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Primary language of public non-forks with a detected language. Python: 11, Jupyter Notebook: 7, HTML: 3, C: 1, Java: 1"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="2025-12-24 to 2026-12-23. 26 active days. Peak: 12 contributions in a day. Longest streak in this period: 3 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="2025-12-25 to 2026-12-24. 26 active days. Peak: 12 contributions in a day. Longest streak in this period: 3 days."></picture>
 
 </div>
 
